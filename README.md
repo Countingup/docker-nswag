@@ -22,6 +22,7 @@ $ docker run -it countingup/nswag help
 ```
 
 ## Changelog
+ - 2026-12-14 -- Rebuild to update base image for security vulns (Microsoft.AspNetCore.App.Runtime.linux-musl-x64, Microsoft.NETCore.App.Runtime.linux-musl-x64)
  - 2026-12-07 -- Rebuild to update base image for security vulns
  - 2026-11-19 -- Rebuild to update base image for security vulns (openssl)
  - 2026-11-16 -- Rebuild to update base image for security vulns (Microsoft.AspNetCore.App.Runtime.linux-musl-x64)
